@@ -1,0 +1,23 @@
+{
+  "name": "chess-mcp",
+  "displayName": "Chess MCP",
+  "version": "1.0.0",
+  "description": "Play, analyze and study chess with the Stockfish 18 engine via the remote Chess MCP server.",
+  "author": {
+    "name": "Morsy Cheikhrouhou",
+    "email": "morsy@specialized.live"
+  },
+  "homepage": "https://chess.specialized.live",
+  "license": "UNLICENSED",
+  "keywords": [
+    "chess",
+    "stockfish",
+    "mcp",
+    "analysis"
+  ],
+  "mcpServers": {
+    "chess-mcp": {
+      "url": "https://chess.specialized.live/mcp"
+    }
+  }
+}
